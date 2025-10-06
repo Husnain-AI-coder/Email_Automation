@@ -1,0 +1,15 @@
+[project]
+name = "email-automation"
+version = "0.1.0"
+description = "An AI-powered agent for generating and sending cold sales emails using OpenAI Agent SDK and APIs"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=2.1.0",
+    "openai-agents>=0.1.0",
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+    "sendgrid>=6.12.5",
+]
